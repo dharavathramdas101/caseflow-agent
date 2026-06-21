@@ -309,7 +309,7 @@ streamlit run dashboard/app.py
 
 Opens at `http://localhost:8501`
 
-**Login credentials:**
+> **Demo credentials** — these are hardcoded for local demo use only. Not real accounts, not connected to any auth service.
 
 | Username | Password | Access |
 |---|---|---|
